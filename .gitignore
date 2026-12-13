@@ -25,3 +25,9 @@ searchIndex.json
 *.bak
 *.old
 EOF
+# Git backup folders
+.git-backup/
+**/.git-backup/
+
+# Temporary Google Drive uploads
+**/.tmp.driveupload/
